@@ -10,6 +10,14 @@ import { errorHandler } from './middleware/error.middleware.js'
 
 const app = express()
 
+app.get('/', (req, res) => {
+  res.status(200).json({
+    success: true,
+    message: 'OCAI Awards API is running',
+    healthCheck: '/api/health',
+  })
+})
+
 // Security headers
 app.use(helmet())
 
