@@ -1,0 +1,48 @@
+
+export const userData = [
+  {
+    id: 'user-001',
+    name: 'Aman Verma',
+    email: 'aman@example.com',
+    mobile: '+91 9876543210',
+    role: 'user',
+    registeredAt: '2026-11-20T10:30:00.000Z',
+    nominationIds: ['nom-001', 'nom-002'],
+  },
+  {
+    id: 'user-002',
+    name: 'Riya Sharma',
+    email: 'riya@example.com',
+    mobile: '+91 9876543211',
+    role: 'user',
+    registeredAt: '2026-11-22T09:15:00.000Z',
+    nominationIds: ['nom-003'],
+  },
+  {
+    id: 'user-003',
+    name: 'Kabir Khan',
+    email: 'kabir@example.com',
+    mobile: '+91 9876543212',
+    role: 'user',
+    registeredAt: '2026-11-25T12:00:00.000Z',
+    nominationIds: ['nom-004'],
+  },
+  {
+    id: 'user-004',
+    name: 'Meera Singh',
+    email: 'meera@example.com',
+    mobile: '+91 9876543213',
+    role: 'user',
+    registeredAt: '2026-12-02T08:45:00.000Z',
+    nominationIds: [],
+  },
+  {
+    id: 'user-005',
+    name: 'Arjun Patel',
+    email: 'arjun@example.com',
+    mobile: '+91 9876543214',
+    role: 'user',
+    registeredAt: '2026-12-03T14:20:00.000Z',
+    nominationIds: [],
+  },
+]
